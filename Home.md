@@ -1,6 +1,6 @@
 # Kaos-Blue CSSE4011 
 ## Project Overview
-Extending practical 3, team Kaos-Blue will create a Galaga style game, where the user controls the game by moving around in real life. 
+Extending practical 3, team Kaos-Blue will create a Galaga style game, where the user controls the game with physical movement in a grid. 
 ## Wiki Summary
 The wiki holds the following pages:
 1.  Project Description
