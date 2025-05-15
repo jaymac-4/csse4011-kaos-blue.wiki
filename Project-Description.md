@@ -1,4 +1,3 @@
-# Description and Scenario
 The goal of Kaos-Blue is to develop an interactive game based around tracking the real-time movements of a player physically moving in a grid. The game will function similar to Galaga, a space shooter where the player moves around, shooting upwards against rows of spaceships shooting down at the player. The goal of the game is to destroy as many enemy ships as possible to gain points, whilst also avoiding being destroyed yourself and losing all of your lives. 
 
 To achieve this functionality, a grid will be created using three tracking nodes, an NRF52840 and two B-L475E_IOT boards. These boards will be connected to a singular AWR1843 mmWave boost radar, as well as one ultrasonic sensor each, aligned in a triangle. The player will hold two devies, a user action node (Thingy52) and a display node (M5Core2) which have the following roles. 
