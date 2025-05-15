@@ -12,4 +12,4 @@ A speaker connected to the base node will be acting as an actuator for the proje
 * Current position
 * Current score
 * Number of lives
-* Game state, paused/playing
+* Game state (paused/playing)
