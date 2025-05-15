@@ -3,10 +3,10 @@
 Extending practical 3, team Kaos-Blue will create a Galaga style game, where the user controls the game by moving around in real life. 
 ## Wiki Summary
 The wiki holds the following pages:
-* Project Description
-* System Overview
-* DIKW Pyramid
-* Key Performance Indicators
+1.  Project Description
+2.  System Overview
+3.  DIKW Pyramid
+4.  Key Performance Indicators
 ## Team Members
 ### Michael Begg – 47423882
 game functionality, dashboard, Bluetooth, algorithms, thingy stuff (tilt, life colour, button press)
