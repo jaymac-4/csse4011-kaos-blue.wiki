@@ -16,3 +16,6 @@ Thomas is responsible for developing the tracker nodes that will track the playe
 
 ### Jayden Mackenzie - 47450301
 Jayden is responsible for the graphics and sound effects of the game. This will be achieved with the M5Core2, utilising the onboard ILI9342C screen with the LVGL library for the graphics and the NS4168 speaker for the sound effects. Jayden will also work as an assistant to the game functionality, create the poster for the final project, and maintain this wiki. 
+
+# GANTT Chart
+![image](https://github.com/user-attachments/assets/9d8ac3aa-99a6-4f4a-8fc9-8b5b4dccc48d)
